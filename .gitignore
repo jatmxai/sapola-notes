@@ -1,0 +1,12 @@
+node_modules/
+dist/
+images*
+vol1_images/
+*.log
+*.env
+*.pdf
+*.zip
+*.tar.gz
+pdf/*
+.venv/
+__pycache__/
